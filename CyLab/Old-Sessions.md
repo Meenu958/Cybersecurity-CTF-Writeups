@@ -53,6 +53,10 @@ I also noticed that the database keys contained the prefix `session:`, which was
 
 The application exposed its server-side session table through a publicly accessible page.
 
+
+<img width="1141" height="670" alt="image" src="https://github.com/user-attachments/assets/467d2440-ec01-41bd-a77c-40eaa5e7f7b3" />
+
+
 This resulted in the disclosure of session identifiers associated with different users.
 
 ## 7. Learning from the Exploitation
