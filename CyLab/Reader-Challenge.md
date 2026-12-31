@@ -125,4 +125,5 @@ The Reader challenge helped me understand Linux file permissions and how they co
 I learned that even if a file is visible in a directory, its contents cannot be accessed without the required permissions. By using `chmod`, I was able to modify the permissions and successfully retrieve the flag.
 
 
+<img width="1218" height="440" alt="Reader challenge" src="https://github.com/user-attachments/assets/19b1243e-e5f0-40e4-b531-84dc28e0d80f" />
 
